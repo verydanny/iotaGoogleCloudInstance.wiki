@@ -7,8 +7,13 @@ for free for at least 3 months.
 [Starting Your Instance](https://github.com/verydanny/iotaGoogleCloudInstance/wiki/Starting-Your-Instance)  
 [Installing IRI](https://github.com/verydanny/iotaGoogleCloudInstance/wiki/Installing-IRI)  
 [Monitoring IRI](https://github.com/verydanny/iotaGoogleCloudInstance/wiki/Monitoring-IRI)  
-[Installing Nelson](#installing-nelson) (Only Nelson, no manual neighbors) 
+[Installing Nelson](https://github.com/verydanny/iotaGoogleCloudInstance/wiki/Installing-Nelson) (Only Nelson, no manual neighbors) 
 
 Soon:   
 Installing Nelson with manual neighbors  
 Adding nelson.gui for node monitoring  
+
+I'm running 6 nodes now, please help out the cost by donating here:
+
+ETH:  `0x80db79A9ECA38Bc790b80FA06F42683A5FCfB32A`   
+IOTA: `AHKTYQKUMNUIEVSXYBJSRMRYSMGNTKSLHIUZRCHJIJJUZ9WUYUXISAXHUJUESQVIAIZDBGUBIGENYOSNBPKCELWZRX`
