@@ -2,7 +2,7 @@
 
 2. Once created and logged in, you have to create a project.
 
-<img src="./static/images/gc1.png" style="max-width: 450px">  
+<img src="https://github.com/verydanny/iotaGoogleCloudInstance/raw/master/static/images/gc1.png" style="max-width: 450px">  
 
 3. Once the box opens, create a new project "+", call it "Iota".
 
@@ -29,7 +29,7 @@ ssh, etc. Here's the location of all specific zones: (https://cloud.google.com/c
 
 13. We must enable all the ports for IRI and nelson to work properly, In the search box type `External IP addresses`. You'll see your server, make sure you change the IP from `Ephemeral` to `Static`.
 
-<img src="./static/images/gc2.png" style="max-width: 450px">  
+<img src="https://github.com/verydanny/iotaGoogleCloudInstance/raw/master/static/images/gc2.png" style="max-width: 450px">  
 
 14. Now we have to enable the necessary ports. Click `Firewall rules` on the left side. Create a new firewall rule,
 we have 4 ports we have to open (14265, udp 14600, tcp 15600, and 16600 for nelson).
@@ -51,4 +51,4 @@ Specified protocols and ports: `tcp; udp:14265;`
 
 20. Go back to Instances, Google Compute, click on `SSH` to access the shell and part 2, Installing IRI.
 
-<img src="./static/images/gc3.png" style="max-width: 450px">  
+<img src="https://github.com/verydanny/iotaGoogleCloudInstance/raw/master/static/images/gc3.png" style="max-width: 450px">  
