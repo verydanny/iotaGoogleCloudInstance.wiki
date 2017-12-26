@@ -1,0 +1,14 @@
+## Getting IRI running on a Google Cloud Instance
+
+Google Cloud gives you $300 in free credit once you join, so that's a node running
+for free for at least 3 months.
+
+**Table of Contents:**  
+[Starting Your Instance](#starting-your-instance)  
+[Installing IRI](#installing-iri)  
+[Monitoring IRI](#monitoring-iri)  
+[Installing Nelson](#installing-nelson) (Only Nelson, no manual neighbors) 
+
+Soon:   
+Installing Nelson with manual neighbors  
+Adding nelson.gui for node monitoring  
