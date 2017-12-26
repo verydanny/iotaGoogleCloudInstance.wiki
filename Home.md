@@ -4,7 +4,7 @@ Google Cloud gives you $300 in free credit once you join, so that's a node runni
 for free for at least 3 months.
 
 **Table of Contents:**  
-[Starting Your Instance](#starting-your-instance)  
+Starting Your Instance
 [Installing IRI](#installing-iri)  
 [Monitoring IRI](#monitoring-iri)  
 [Installing Nelson](#installing-nelson) (Only Nelson, no manual neighbors) 
