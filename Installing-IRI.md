@@ -88,7 +88,7 @@ HEADLESS = true
 DEBUG = false
 TESTNET = false
 DB_PATH = mainnetdb
-RESCAN_DB = true
+RESCAN_DB = false
 REMOTE_LIMIT_API="removeNeighbors, addNeighbors, interruptAttachingToTangle, attachToTangle, getNeighbors"
 NEIGHBORS = {{ NEIGHBORS GO HERE }}
 EOF
