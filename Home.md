@@ -6,7 +6,7 @@ for free for at least 3 months.
 **Table of Contents:**   
 [Starting Your Instance](https://github.com/verydanny/iotaGoogleCloudInstance/wiki/Starting-Your-Instance)  
 [Installing IRI](https://github.com/verydanny/iotaGoogleCloudInstance/wiki/Installing-IRI)  
-[Monitoring IRI](#monitoring-iri)  
+[Monitoring IRI](https://github.com/verydanny/iotaGoogleCloudInstance/wiki/Monitoring-IRI)  
 [Installing Nelson](#installing-nelson) (Only Nelson, no manual neighbors) 
 
 Soon:   
