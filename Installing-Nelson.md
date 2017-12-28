@@ -86,7 +86,7 @@ sudo service stop iota && sudo rm -r /home/iota/node/mainnet.log && sudo rm -r /
 ```bash
 cat << "EOF" | sudo tee /lib/systemd/system/nelson.service
 [Unit]
-Description=IOTA Peer Manager
+Description=Nelson
 After=network.target
 
 [Service]
@@ -96,6 +96,7 @@ ProtectSystem=full
 TimeoutStopSec=60
 KillMode=mixed
 ExecStart=/usr/bin/nelson --config /home/nelson/config.ini
+SyslogIdentifier=NELSON
 Restart=on-failure
 RestartSec=5s
 
