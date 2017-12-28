@@ -135,4 +135,9 @@ sudo service nelson start
 sudo npm install -g nelson.cli@{{ NEW VERSION HERE }}
 ```
 
+for example:
+```bash
+sudo npm install -g nelson.cli@0.3.0
+```
+
 3. Now you can restart nelson. Be sure to check back here periodically because I will update the nelson config.
