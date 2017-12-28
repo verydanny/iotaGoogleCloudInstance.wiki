@@ -1,3 +1,10 @@
+### Table of Contents
+- [Install Nelson](#install-nelson)
+- [Enable Nelson service](#enable-nelson-service)
+- [Upgrade Nelson](#upgrade-nelson)
+
+## Install Nelson
+
 1. Install nodejs 8+ and npm:
 ```bash
 curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
@@ -82,7 +89,11 @@ sudo service stop iota && sudo rm -r /home/iota/node/mainnet.log && sudo rm -r /
 
 9. It takes patience.
 
-10. If you want to have nelson as a service, copy past the following below and press enter:  
+## Enable Nelson Service
+
+***TIP:** Remember if nelson is running now and you want to enable it as a service to stop it with `ctrl+x`.  
+
+1. If you want to have nelson as a service, and you followed the guide up till now, paste the following and press enter:  
 ```bash
 cat << "EOF" | sudo tee /lib/systemd/system/nelson.service
 [Unit]
@@ -105,12 +116,23 @@ WantedBy=multi-user.target
 EOF
 ```
 
-11. Then do:  
+2. Then do:  
 ```
 sudo systemctl daemon-reload && sudo systemctl enable nelson.service
 ```
 
-12. You can now launch nelson as a service with:  
+3. You can now launch nelson as a service with:  
 ```
 sudo service nelson start
 ```
+
+## Upgrade Nelson
+
+1. Nelson will require upgrading from time to time, I'm writing an automated script for that, but it's not too high on my priorities. For now you must `ctrl+x` out of nelson if it's not a service or `sudo service nelson stop` if it is a service.
+
+2. Go to [nelson.cli NPM page](https://www.npmjs.com/package/nelson.cli) and see what the latest version is in the right sidebar.
+```bash
+sudo npm install -g nelson.cli@{{ NEW VERSION HERE }}
+```
+
+3. Now you can restart nelson. Be sure to check back here periodically because I will update the nelson config.
