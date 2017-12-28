@@ -81,3 +81,35 @@ sudo service stop iota && sudo rm -r /home/iota/node/mainnet.log && sudo rm -r /
 ```
 
 9. It takes patience.
+
+10. If you want to have nelson as a service, copy past the following below and press enter:  
+```bash
+cat << "EOF" | sudo tee /lib/systemd/system/nelson.service
+[Unit]
+Description=IOTA Peer Manager
+After=network.target
+
+[Service]
+User=root
+Type=simple
+ProtectSystem=full
+TimeoutStopSec=60
+KillMode=mixed
+ExecStart=/usr/bin/nelson --config /home/nelson/config.ini
+Restart=on-failure
+RestartSec=5s
+
+[Install]
+WantedBy=multi-user.target
+EOF
+```
+
+11. Then do:  
+```
+sudo systemctl daemon-reload && sudo systemctl enable nelson.service
+```
+
+12. You can now launch nelson as a service with:  
+```
+sudo service nelson start
+```
