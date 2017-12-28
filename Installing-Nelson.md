@@ -36,8 +36,8 @@ outgoingMax = 5
 isMaster = false
 silent = false
 gui = false
-lazyLimit = 150
-lazyTimesLimit = 2
+lazyLimit = 300
+lazyTimesLimit = 3
 getNeighbors = https://raw.githubusercontent.com/SemkoDev/nelson.cli/master/ENTRYNODES
 EOF
 ```
