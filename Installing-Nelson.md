@@ -23,7 +23,7 @@ sudo npm install -g nelson.cli
 
 4. Run this command and then paste in the config.
 ```bash
-cat << "EOF" | sudo -u iota tee /home/nelson/config.ini
+cat << "EOF" | sudo -u nelson tee /home/nelson/config.ini
 ```
 Config:
 ```
